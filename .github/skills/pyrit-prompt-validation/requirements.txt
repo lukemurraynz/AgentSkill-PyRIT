@@ -1,6 +1,6 @@
 # PyRIT prompt validation dependencies.
 # Verify the current PyRIT release notes before changing API-dependent tests.
-pyrit>=0.13.0
+pyrit>=1.0.0
 
 azure-identity>=1.15.0
 
